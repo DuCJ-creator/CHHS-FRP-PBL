@@ -1,4 +1,4 @@
-# CHHS-FRP-PBL-G7 · To Wonder in Stories 漫遊故事林
+# CHHS-FRP-PBL-G7 · To Wander in Stories 漫遊故事林
 
 CHHS 特色課程 PBL 線上英文繪本：50 個故事，英文＋中文翻譯＋英文朗讀。
 

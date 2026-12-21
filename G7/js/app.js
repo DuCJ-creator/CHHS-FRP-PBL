@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var BOOK = { titleEn: "CHHS-FRP-PBL-G7 · To Wonder in Stories", titleZh: "漫遊故事林", totalStories: 50 };
+  var BOOK = { titleEn: "CHHS-FRP-PBL-G7 · To Wander in Stories", titleZh: "漫遊故事林", totalStories: 50 };
   var CATALOG = window.IVOCAB_CATALOG || [];
   var CATALOG_BY_UNIT = {};
   CATALOG.forEach(function (c) { CATALOG_BY_UNIT[c.unit] = c; });
@@ -308,7 +308,7 @@
     var doneCount = CATALOG.filter(function (m) { var pp = progress[m.unit]; return pp && pp.finished; }).length;
     app.innerHTML =
       '<main class="wrap">' +
-      '<header class="shelf-head"><p class="eyebrow">CHHS-FRP-PBL-G7 · 漫遊故事林 · TO WONDER IN STORIES</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
+      '<header class="shelf-head"><p class="eyebrow">CHHS-FRP-PBL-G7 · 漫遊故事林 · TO WANDER IN STORIES</p><h1>' + esc(BOOK.titleZh) + "</h1>" +
       "<p>" + esc(BOOK.titleEn) + " · 共 " + BOOK.totalStories + " 個故事 · 英文＋中文＋朗讀</p>" +
       '<p class="tagline">循著文字的小徑，走進故事深處。Follow the trail of words into the stories.</p><p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length + " 個故事</p></header>" +
       '<div class="search-box">' + ICON_SEARCH +
