@@ -1,0 +1,700 @@
+{
+ "all_story_titles": [
+  "The Teapot and the Phone Screen",
+  "Two Homes, One Road",
+  "The Puppet Theatre by the Port",
+  "The Long Table of Harvest",
+  "Four Seasons on Our Street",
+  "When the Sidewalk Opened",
+  "The Fair on Our Street",
+  "Smoke, Yams, and New Neighbors",
+  "The New Resident on the Fifth Floor",
+  "The Zoo Team",
+  "One Bag of Garlic",
+  "The Gathering at the Old House",
+  "Everyone on Stage",
+  "After the Typhoon",
+  "The River Beyond the Bridge",
+  "The Honest Result",
+  "The Little Hotel by the Metro",
+  "The Alley Garden We Saved Together",
+  "Many Hands on the Mountain Trail",
+  "The Dolphin on the Morning Sand",
+  "How Our Town Rose Again",
+  "The Station Clerk Who Started Moving",
+  "Second Place, First in Respect",
+  "The Girl Who Heard Broken Things",
+  "My Blue Shoes",
+  "Grandma's Flowers, Our New Bags",
+  "One Road, One Library, My Own Promise",
+  "Taste First, Hurry Later",
+  "Toast Before the First Match",
+  "The Dryer That Listened to the Wind",
+  "The Captain Who Listened First",
+  "Live from the Forest Trail",
+  "The Rules Nobody Wrote Down",
+  "Two Summers, One Choice",
+  "Under the Flat Mountain",
+  "Everyone's Playground",
+  "The Week Mom Traveled",
+  "Plan B at the School Fair",
+  "The Wolf in My Drawing",
+  "A Wider World in Tainan",
+  "Three Minutes We Practiced For",
+  "Ask Before You Share",
+  "Courage on the Same Page",
+  "Many Tables, One Courtyard",
+  "The Forum by the River",
+  "Confucius in Our Classroom",
+  "The Dare I Did Not Take",
+  "Guests Who Became Friends",
+  "Tents, Trust, and Bamboo Shoots",
+  "Before the Typhoon Comes"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Level 2",
+  "title_zh": "初二英文繪本",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 2,
+  "code": "L2U2",
+  "title_en": "Two Homes, One Road",
+  "title_zh": "兩個家，一條路",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "My sister left our Pingtung fishing village for Taipei, and I envied her city life.",
+      "zh": "姊姊離開我們屏東的漁村到臺北工作，我很羨慕她的城市生活。"
+     },
+     {
+      "en": "In her photos she crossed bright streets with ease, took trains everywhere, and ate in famous restaurants.",
+      "zh": "在她的照片裡，她輕鬆地走過明亮的街道，搭火車到處去，還在有名的餐廳吃飯。"
+     },
+     {
+      "en": "At home the bus came twice a day, the clinic closed early, and Father was often absent from dinner.",
+      "zh": "在家裡，公車一天只有兩班，診所很早關門，爸爸也常常缺席晚餐。"
+     },
+     {
+      "en": "Worst of all, nothing exciting happened on our quiet shore, a heaven to everyone except me.",
+      "zh": "最糟糕的是，我們安靜的岸邊從來沒有刺激的事發生；那裡對每個人來說都像天堂，除了我。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "When she came home one weekend, she promised to show me her Taipei, so I rode north with her.",
+      "zh": "她某個週末回家時，答應帶我看她的臺北，於是我跟著她北上。"
+     },
+     {
+      "en": "The city amazed me: hospitals, bookstores, and offices of every industry stood minutes apart.",
+      "zh": "城市讓我驚嘆：醫院、書店，還有各行各業的辦公室，彼此只相隔幾分鐘。"
+     },
+     {
+      "en": "But her room was smaller than our kitchen, rent ate half her pay, and she brushed past strangers daily.",
+      "zh": "但她的房間比我們家廚房還小，房租吃掉她一半的薪水，她每天都與陌生人擦身而過。"
+     },
+     {
+      "en": "That night she whispered, \"I miss the sea, and knowing whose papaya tree is whose.\"",
+      "zh": "那天晚上她輕聲說：「我想念大海，也想念那種知道哪棵木瓜樹是誰家的感覺。」"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Back home, Grandma served pork with rice and cut a ripe fruit from behind the house.",
+      "zh": "回到家，阿嬤端上豬肉配白飯，還切了一顆屋後熟透的果子。"
+     },
+     {
+      "en": "The current beyond the harbor was strong, and Father warned us never to swim there.",
+      "zh": "港口外的水流很強，爸爸警告我們絕對不要在那裡游泳。"
+     },
+     {
+      "en": "I had once been scared of that dark water, but he taught me to read and respect the waves.",
+      "zh": "我曾經害怕那片黑暗的海水，但他教我看懂海浪，並且尊敬它們。"
+     },
+     {
+      "en": "\"The sea is our source of food and work,\" he said, \"so we follow the legal fishing seasons.\"",
+      "zh": "他說：「大海是我們食物和工作的源頭，所以我們遵守合法的漁期。」"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Still, village life had its difficulty: when the pump broke, our street waited days for a repair.",
+      "zh": "不過，鄉村生活也有它的困難：抽水機壞掉時，我們整條街等了好幾天才等到修理。"
+     },
+     {
+      "en": "Our radio no longer functioned, rain stopped the internet, and necessary medicine meant a long trip to town.",
+      "zh": "我們的老收音機不再能運作了，大雨會讓網路中斷，為了必要的藥還得跑一趟遠路進城。"
+     },
+     {
+      "en": "Mother held firm to her belief that these problems deserved a better approach, not surrender.",
+      "zh": "媽媽堅持她的信念：這些問題值得用更好的方法面對，而不是放棄。"
+     },
+     {
+      "en": "She never used them as an excuse to give up, yet I saw her quiet struggle when bills arrived.",
+      "zh": "她從不拿這些問題當作放棄的藉口，但帳單寄來時，我看見她無聲的掙扎。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "So we tried an idea: my sister sold our neighbors' dried fish and fruit online.",
+      "zh": "於是我們試了一個想法：姊姊把鄰居的魚乾和水果放到網路上賣。"
+     },
+     {
+      "en": "Orders grew, and the village earned city money without anyone having to leave.",
+      "zh": "訂單越來越多，村子在沒有人需要離開的情況下，賺到了城市的錢。"
+     },
+     {
+      "en": "Our school baseball team even beat a famous Taipei team, and everyone cheered until sunset.",
+      "zh": "我們學校的棒球隊甚至擊敗了一支有名的臺北隊伍，大家歡呼到日落。"
+     },
+     {
+      "en": "Grandma wiped away a tear and called our home a treasure no salary could buy.",
+      "zh": "阿嬤擦掉一滴眼淚，說我們的家是任何薪水都買不到的財寶。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "I washed the salt from my hands and thought about the two lives I had seen.",
+      "zh": "我洗掉手上的鹽，思考著我看見的兩種生活。"
+     },
+     {
+      "en": "The city offered chances we lacked; the village gave complete quiet and neighbors who knew my name.",
+      "zh": "城市提供我們缺少的機會；鄉村給我徹底的安靜，還有知道我名字的鄰居。"
+     },
+     {
+      "en": "The gap was real, but a road, a phone, and caring people could make it smaller.",
+      "zh": "差距是真實的，但一條路、一支手機，還有關心彼此的人，可以讓它變小。"
+     },
+     {
+      "en": "I would study hard, keep both doors open, and one day make a mature choice.",
+      "zh": "我要努力讀書，讓兩扇門都開著，有一天再做出成熟的選擇。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "absent",
+    "pos": "adj.",
+    "zh": "缺席的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 16,
+      "form": "absent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was absent from school due to illness.",
+    "example_zh": "他因病缺課。"
+   },
+   {
+    "n": 2,
+    "word": "approach",
+    "pos": "n.",
+    "zh": "靠近；方法；門徑",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 12,
+      "form": "approach",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "We need to take a different approach to the problem.",
+    "example_zh": "我們需要採取不同的方法來解決這個問題。"
+   },
+   {
+    "n": 3,
+    "word": "beat",
+    "pos": "v.",
+    "zh": "擊敗；敲擊",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "beat",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Our team beat theirs by two points.",
+    "example_zh": "我們隊以兩分之差擊敗了他們。"
+   },
+   {
+    "n": 4,
+    "word": "brush",
+    "pos": "v.",
+    "zh": "刷",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 15,
+      "form": "brushed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She brushes her hair every morning to keep it smooth and untangled.",
+    "example_zh": "她每天早上梳理頭髮，以保持頭髮順滑且不打結。"
+   },
+   {
+    "n": 5,
+    "word": "complete",
+    "pos": "adj.",
+    "zh": "完整的；徹底的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 9,
+      "form": "complete",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "This list is not complete.",
+    "example_zh": "這個名單不完全。"
+   },
+   {
+    "n": 6,
+    "word": "current",
+    "pos": "n.",
+    "zh": "水流；電流",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 1,
+      "form": "current",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The river had a strong current, making swimming challenging.",
+    "example_zh": "河水湍急，游泳很有挑戰性。"
+   },
+   {
+    "n": 7,
+    "word": "difficulty",
+    "pos": "n.",
+    "zh": "困難",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 5,
+      "form": "difficulty",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Overcoming difficulty requires resilience and a positive mindset.",
+    "example_zh": "克服困難需要韌性和積極的心態。"
+   },
+   {
+    "n": 8,
+    "word": "ease",
+    "pos": "n.",
+    "zh": "容易；不費力；舒適；悠閒；放鬆；緩和",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "ease",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He passed the exam with ease.",
+    "example_zh": "他很輕鬆地透過了考試。"
+   },
+   {
+    "n": 9,
+    "word": "excuse",
+    "pos": "n.",
+    "zh": "藉口",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 6,
+      "form": "excuse",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He made an excuse for being late to the meeting.",
+    "example_zh": "他為開會遲到找了個藉口。"
+   },
+   {
+    "n": 10,
+    "word": "firm",
+    "pos": "adv.",
+    "zh": "穩固地；牢固地",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 2,
+      "form": "firm",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "He held firm to his principles.",
+    "example_zh": "他堅持自己的原則。"
+   },
+   {
+    "n": 11,
+    "word": "function",
+    "pos": "v.",
+    "zh": "起作用",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "functioned",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The couch sometimes functions as a bed.",
+    "example_zh": "這個沙發有時候被當作床來使用。"
+   },
+   {
+    "n": 12,
+    "word": "heaven",
+    "pos": "n.",
+    "zh": "天堂；天國",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 11,
+      "form": "heaven",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Green Island is truly a heaven on earth.",
+    "example_zh": "綠島真是人間天堂。"
+   },
+   {
+    "n": 13,
+    "word": "industry",
+    "pos": "n.",
+    "zh": "企業；行業",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "industry",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The industry was growing rapidly, creating new job opportunities.",
+    "example_zh": "該行業發展迅速，創造了新的就業機會。"
+   },
+   {
+    "n": 14,
+    "word": "legal",
+    "pos": "adj.",
+    "zh": "合法的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 15,
+      "form": "legal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "It's important to abide by the legal requirements and regulations.",
+    "example_zh": "遵守法律要求和規定很重要。"
+   },
+   {
+    "n": 15,
+    "word": "mature",
+    "pos": "adj.",
+    "zh": "成熟的；到期的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 13,
+      "form": "mature",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "As he grew older, he became more mature and responsible.",
+    "example_zh": "隨著年齡的增長，他變得更加成熟和負責任。"
+   },
+   {
+    "n": 16,
+    "word": "necessary",
+    "pos": "adj.",
+    "zh": "需要的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 10,
+      "form": "necessary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Eating a balanced diet is necessary for good health.",
+    "example_zh": "均衡飲食對身體健康是必要的。"
+   },
+   {
+    "n": 17,
+    "word": "papaya",
+    "pos": "n.",
+    "zh": "木瓜",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 11,
+      "form": "papaya",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She enjoyed a ripe and juicy papaya for breakfast, savoring its tropical flavor.",
+    "example_zh": "她享受著成熟多汁的木瓜作為早餐，品味其熱帶風味。"
+   },
+   {
+    "n": 18,
+    "word": "pork",
+    "pos": "n.",
+    "zh": "豬肉",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 4,
+      "form": "pork",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They cooked a delicious pork dish for dinner.",
+    "example_zh": "他們做了一道美味的豬肉作為晚餐。"
+   },
+   {
+    "n": 19,
+    "word": "promise",
+    "pos": "v.",
+    "zh": "答應",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 7,
+      "form": "promised",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He promised to always be there for her.",
+    "example_zh": "他發誓永遠在她身邊。"
+   },
+   {
+    "n": 20,
+    "word": "repair",
+    "pos": "n.",
+    "zh": "修理",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 16,
+      "form": "repair",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The car is in need of repair.",
+    "example_zh": "這輛車需要修理了。"
+   },
+   {
+    "n": 21,
+    "word": "scared",
+    "pos": "adj.",
+    "zh": "害怕的；受驚的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 4,
+      "form": "scared",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was scared of the loud thunder.",
+    "example_zh": "她害怕響亮的雷聲。"
+   },
+   {
+    "n": 22,
+    "word": "shore",
+    "pos": "n.",
+    "zh": "岸邊",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 9,
+      "form": "shore",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The beach shore is covered in white sand.",
+    "example_zh": "海灘上覆蓋著白色的沙子。"
+   },
+   {
+    "n": 23,
+    "word": "source",
+    "pos": "n.",
+    "zh": "源頭",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 4,
+      "form": "source",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The book provided a valuable source of information.",
+    "example_zh": "該書提供了寶貴的資訊來源。"
+   },
+   {
+    "n": 24,
+    "word": "struggle",
+    "pos": "n.",
+    "zh": "使勁；掙扎",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 15,
+      "form": "struggle",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Many young people experience a struggle for independence.",
+    "example_zh": "很多年輕人都會經歷爭取獨立的鬥爭。"
+   },
+   {
+    "n": 25,
+    "word": "tear",
+    "pos": "n.",
+    "zh": "眼淚",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 4,
+      "form": "tear",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wiped away a tear that rolled down her cheek.",
+    "example_zh": "她擦去從臉頰上滾落的一滴眼淚。"
+   },
+   {
+    "n": 26,
+    "word": "treasure",
+    "pos": "n.",
+    "zh": "財寶",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 10,
+      "form": "treasure",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The old map led them to a hidden treasure.",
+    "example_zh": "舊地圖把他們帶到了一個隱藏的寶藏。"
+   },
+   {
+    "n": 27,
+    "word": "wash",
+    "pos": "v.",
+    "zh": "洗",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 1,
+      "form": "washed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please wash your hands before eating.",
+    "example_zh": "請在吃飯前洗手。"
+   },
+   {
+    "n": 28,
+    "word": "worst",
+    "pos": "adv.",
+    "zh": "最壞地；最惡劣地；最不利地",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 0,
+      "form": "Worst",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Worst of all, I lost the watch my father had given me.",
+    "example_zh": "最糟糕的是，我弄丟了我爸爸給我的手錶。"
+   }
+  ]
+ }
+}
