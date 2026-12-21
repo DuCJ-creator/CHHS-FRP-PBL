@@ -5,34 +5,217 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHHS-FRP-PBL · CHHS 特色課程</title>
 <meta name="description" content="CHHS-FRP-PBL 特色課程：G7 漫遊故事林、G8 縱覽人間世、G9 與科學共舞。英文故事 · 中文翻譯 · 英文朗讀。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
-         margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-         background: #f7f4ec; color: #14221d; }
-  @media (prefers-color-scheme: dark) { body { background: #1d1a16; color: #ece4d4; } }
-  main { text-align: center; padding: 2rem 1.25rem; max-width: 52rem; }
-  h1 { font-family: Georgia, "Noto Serif TC", serif; color: #123b31; font-size: 1.9rem; margin: 0 0 .4rem; }
-  @media (prefers-color-scheme: dark) { h1 { color: #ece4d4; } }
-  .sub { opacity: .75; margin: 0 0 2rem; }
-  .levels { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-  a.level { display: block; padding: 1.4rem 1.6rem; border-radius: 1rem; text-decoration: none;
-    background: #fff; color: inherit; box-shadow: 0 2px 14px rgba(90,70,40,.14); min-width: 11rem; }
-  @media (prefers-color-scheme: dark) { a.level { background: #2a251e; } }
-  .level b { display: block; font-size: 1.15rem; margin-bottom: .3rem; }
-  .level .zh { display: block; font-size: 1.3rem; font-weight: 700; margin: .2rem 0; }
-  footer { margin-top: 2.5rem; font-size: .85rem; opacity: .7; }
+:root{
+  --ink:#14221d; --paper:#f6f1e5; --gold:#b8913f; --gold-soft:#d8bc7a;
+  --g7:#123b31; --g7a:#718f5f; --g8:#4d241c; --g8a:#b95d43; --g9:#173b39; --g9a:#4f9994;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);
+  font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC",sans-serif;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #fffaf0 0%, transparent 60%),
+    radial-gradient(900px 600px at 8% 108%, rgba(113,143,95,.20), transparent 60%),
+    radial-gradient(900px 600px at 96% 108%, rgba(79,153,148,.18), transparent 60%),
+    linear-gradient(180deg,#f9f5ea,#f1ead9 70%,#ece2cb);
+  overflow-x:hidden}
+body::before{content:"";position:fixed;inset:14px;border:1px solid rgba(184,145,63,.45);outline:1px solid rgba(184,145,63,.18);outline-offset:5px;pointer-events:none;z-index:5}
+main{max-width:76rem;margin:0 auto;padding:3.2rem 1.6rem 2.6rem;text-align:center;position:relative}
+.eyebrow{letter-spacing:.42em;text-indent:.42em;font-size:.72rem;font-weight:700;color:var(--gold);text-transform:uppercase}
+h1{font-family:"Cormorant Garamond","Noto Serif TC",serif;font-weight:600;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;margin:.35rem 0 .2rem;color:var(--g7)}
+h1 .thin{font-style:italic;font-weight:500;color:var(--gold)}
+.rule{display:flex;align-items:center;gap:.9rem;justify-content:center;margin:1rem auto .9rem;max-width:26rem;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-soft),transparent)}
+.rule span{font-size:.8rem}
+.sub{margin:0;color:#4c554d;line-height:1.9;font-size:.98rem}
+.sub b{color:var(--ink)}
+.journey{margin:1.6rem auto 0;max-width:64rem;position:relative}
+.journey svg{width:100%;height:64px;display:block;overflow:visible}
+.journey .path{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:5 7;opacity:.75;
+  stroke-dashoffset:240;animation:draw 3.2s ease-out .4s forwards}
+.journey .dot{fill:#f9f5ea;stroke:var(--gold);stroke-width:1.6}
+.journey text{font-family:"Cormorant Garamond",serif;font-size:15px;fill:#7a6a42;letter-spacing:.18em}
+@keyframes draw{to{stroke-dashoffset:0}}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:1.7rem;align-items:end;margin-top:.4rem;perspective:1400px}
+a.level{--c:var(--g7);--ca:var(--g7a);position:relative;display:block;text-align:left;text-decoration:none;color:#fdfaf2;
+  border-radius:6px 6px 14px 14px;overflow:hidden;isolation:isolate;
+  box-shadow:0 24px 48px -18px rgba(30,40,30,.45),0 4px 14px rgba(30,40,30,.18);
+  transform:translateY(26px);opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards;
+  transition:box-shadow .45s ease;will-change:transform}
+a.level:nth-child(1){animation-delay:.15s}
+a.level:nth-child(2){animation-delay:.35s;margin-bottom:1.6rem}
+a.level:nth-child(3){animation-delay:.55s;margin-bottom:3.2rem}
+@keyframes rise{to{transform:translateY(0);opacity:1}}
+a.level:hover,a.level:focus-visible{box-shadow:0 38px 64px -20px rgba(30,40,30,.55),0 8px 22px rgba(30,40,30,.22);outline:none}
+a.level:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.slides{position:relative;aspect-ratio:4/4.7;overflow:hidden;background:var(--c)}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;
+  transform:scale(1.12);transition:opacity 1.6s ease}
+.slides img.on{opacity:1;animation:kenburns 7s ease-out forwards}
+@keyframes kenburns{from{transform:scale(1.14) translateY(0)}to{transform:scale(1.03) translateY(-1.5%)}}
+.slides::after{content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(180deg,rgba(10,18,14,.34) 0%,transparent 30%,transparent 42%,rgba(10,18,14,.55) 72%,rgba(8,14,11,.92) 100%)}
+.frame{position:absolute;inset:12px;border:1px solid rgba(216,188,122,.75);outline:1px solid rgba(216,188,122,.28);outline-offset:4px;z-index:3;pointer-events:none;
+  transition:inset .5s ease}
+a.level:hover .frame{inset:9px}
+.shine{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0;transition:opacity .5s;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,244,214,.28) 48%,transparent 62%);
+  transform:translateX(-70%)}
+a.level:hover .shine{opacity:1;transform:translateX(70%);transition:opacity .3s,transform 1.1s ease}
+.grade{position:absolute;top:1.15rem;left:1.35rem;z-index:5}
+.grade .no{font-family:"Cormorant Garamond",serif;font-size:3.4rem;line-height:.9;font-weight:600;
+  color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.grade .no small{font-size:1.15rem;letter-spacing:.3em;vertical-align:top}
+.grade .stage{display:inline-block;margin-top:.45rem;padding:.18rem .6rem;border:1px solid rgba(216,188,122,.85);
+  color:#f3e3ba;font-size:.72rem;letter-spacing:.34em;text-indent:.1em;background:rgba(10,18,14,.38);backdrop-filter:blur(3px)}
+.meta{position:absolute;left:0;right:0;bottom:0;z-index:5;padding:1.2rem 1.45rem 1.35rem}
+.code{font-size:.68rem;letter-spacing:.3em;color:var(--gold-soft);font-weight:700}
+.en{font-family:"Cormorant Garamond","Noto Serif TC",serif;font-style:italic;font-size:1.62rem;line-height:1.15;margin:.28rem 0 .1rem}
+.zh{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.85rem;letter-spacing:.14em;line-height:1.25}
+.desc{margin:.5rem 0 0;font-size:.86rem;line-height:1.75;color:rgba(253,250,242,.88)}
+.enter{display:inline-flex;align-items:center;gap:.55rem;margin-top:.85rem;font-size:.8rem;font-weight:700;letter-spacing:.22em;color:#f3e3ba}
+.enter .arr{display:inline-block;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+a.level:hover .enter .arr{transform:translateX(7px)}
+.bar{height:5px;background:linear-gradient(90deg,var(--c),var(--ca),var(--gold-soft))}
+footer{margin-top:2.8rem;font-size:.84rem;color:#6b6a5e;line-height:2}
+footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
+@media (max-width:900px){
+  .levels{grid-template-columns:1fr;max-width:26rem;margin-inline:auto}
+  a.level:nth-child(2),a.level:nth-child(3){margin-bottom:0}
+  .slides{aspect-ratio:4/4.1}
+  .journey{display:none}
+  body::before{inset:8px}
+}
+@media (prefers-color-scheme:dark){
+  body{color:#ece4d4;background:
+    radial-gradient(1100px 520px at 50% -8%, #2a332a 0%, transparent 60%),
+    linear-gradient(180deg,#171b17,#12150f 70%,#0e110c)}
+  h1{color:#e9dfc6}.sub{color:#b9bfae}.sub b{color:#ece4d4}
+  footer{color:#9a9a8a}footer .sig{color:#c9c2ab}
+  .journey .dot{fill:#171b17}.journey text{fill:#c8b384}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important}
+  a.level{opacity:1;transform:none}
+  .slides img{transform:none}
+  .journey .path{stroke-dashoffset:0}
+}
 </style>
 </head>
 <body>
 <main>
-  <h1>CHHS-FRP-PBL</h1>
-  <p class="sub">CHHS 特色課程 · 英文故事 · 中文翻譯 · 英文朗讀<br>Tr. Shirley Du 杜老師</p>
-  <div class="levels">
-    <a class="level" href="G7/"><b>CHHS-FRP-PBL-G7</b>To Wander in Stories<span class="zh">漫遊故事林</span>50 個故事</a>
-    <a class="level" href="G8/"><b>CHHS-FRP-PBL-G8</b>To Explore the World<span class="zh">縱覽人間世</span>50 個故事</a>
-    <a class="level" href="G9/"><b>CHHS-FRP-PBL-G9</b>To Dance with Science<span class="zh">與科學共舞</span>三個 Section · 12 篇閱讀</a>
+  <p class="eyebrow">CHHS · Featured Curriculum · PBL</p>
+  <h1>CHHS-FRP<span class="thin">-PBL</span></h1>
+  <div class="rule" aria-hidden="true"><span>✦</span></div>
+  <p class="sub"><b>CHHS 特色課程</b> · 三年一貫的英文閱讀之旅<br>英文故事 · 中文翻譯 · 英文朗讀</p>
+
+  <div class="journey" aria-hidden="true">
+    <svg viewBox="0 0 1000 64" preserveAspectRatio="none">
+      <path class="path" d="M165,52 C360,52 420,36 500,36 C580,36 640,20 835,20"/>
+      <circle class="dot" cx="165" cy="52" r="5"/><circle class="dot" cx="500" cy="36" r="5"/><circle class="dot" cx="835" cy="20" r="5"/>
+      <text x="165" y="34" text-anchor="middle">GRADE 7</text>
+      <text x="500" y="18" text-anchor="middle">GRADE 8</text>
+      <text x="835" y="8" text-anchor="middle">GRADE 9</text>
+    </svg>
   </div>
-  <footer>線上閱讀，尊重版權 · © Tr. Shirley Du 杜老師，保留所有權利</footer>
+
+  <div class="levels">
+    <a class="level" href="G7/" style="--c:#123b31;--ca:#718f5f" aria-label="CHHS-FRP-PBL-G7 To Wander in Stories 漫遊故事林">
+      <div class="slides">
+        <img class="on" src="G7/images/story-01/cover.webp" alt="">
+        <img data-src="G7/images/story-25/cover.webp" alt="">
+        <img data-src="G7/images/story-50/cover.webp" alt="">
+      </div>
+      <div class="frame"></div><div class="shine"></div>
+      <div class="grade"><div class="no"><small>G</small>7</div><span class="stage">啟程 · WANDER</span></div>
+      <div class="meta">
+        <div class="code">CHHS-FRP-PBL-G7</div>
+        <div class="en">To Wander in Stories</div>
+        <div class="zh">漫遊故事林</div>
+        <p class="desc">循著文字的小徑，走進故事深處。<br>50 個故事 · 1,459 個核心單字</p>
+        <span class="enter">進入課程 <span class="arr">→</span></span>
+      </div>
+      <div class="bar"></div>
+    </a>
+
+    <a class="level" href="G8/" style="--c:#4d241c;--ca:#b95d43" aria-label="CHHS-FRP-PBL-G8 To Explore the World 縱覽人間世">
+      <div class="slides">
+        <img class="on" src="G8/images/story-30/cover.webp" alt="">
+        <img data-src="G8/images/story-01/cover.webp" alt="">
+        <img data-src="G8/images/story-45/cover.webp" alt="">
+      </div>
+      <div class="frame"></div><div class="shine"></div>
+      <div class="grade"><div class="no"><small>G</small>8</div><span class="stage">拓展 · EXPLORE</span></div>
+      <div class="meta">
+        <div class="code">CHHS-FRP-PBL-G8</div>
+        <div class="en">To Explore the World</div>
+        <div class="zh">縱覽人間世</div>
+        <p class="desc">看得更近，走得更遠。<br>50 個故事 · 1,373 個核心單字 · 社會科學</p>
+        <span class="enter">進入課程 <span class="arr">→</span></span>
+      </div>
+      <div class="bar"></div>
+    </a>
+
+    <a class="level" href="G9/" style="--c:#173b39;--ca:#4f9994" aria-label="CHHS-FRP-PBL-G9 To Dance with Science 與科學共舞">
+      <div class="slides">
+        <img class="on" src="G9/images/R1/cover.webp" alt="">
+        <img data-src="G9/images/R4/cover.webp" alt="">
+        <img data-src="G9/images/R7/cover.webp" alt="">
+      </div>
+      <div class="frame"></div><div class="shine"></div>
+      <div class="grade"><div class="no"><small>G</small>9</div><span class="stage">探究 · DISCOVER</span></div>
+      <div class="meta">
+        <div class="code">CHHS-FRP-PBL-G9</div>
+        <div class="en">To Dance with Science</div>
+        <div class="zh">與科學共舞</div>
+        <p class="desc">提問、觀察、發現。<br>三個 Section · 12 篇閱讀 · 2,061 個單字</p>
+        <span class="enter">進入課程 <span class="arr">→</span></span>
+      </div>
+      <div class="bar"></div>
+    </a>
+  </div>
+
+  <footer>
+    <span class="sig">Tr. Shirley Du 杜老師</span><br>
+    線上閱讀，尊重版權 · © Tr. Shirley Du 杜老師，保留所有權利
+  </footer>
 </main>
+<script>
+(function(){
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // cover crossfade — each card on its own offset, like turning pages
+  document.querySelectorAll(".slides").forEach(function(box, card){
+    var imgs = box.querySelectorAll("img");
+    imgs.forEach(function(im){ if(im.dataset.src){ var p=new Image(); p.src=im.dataset.src; } });
+    if(reduced || imgs.length < 2) return;
+    var i = 0;
+    setTimeout(function(){
+      setInterval(function(){
+        imgs[i].classList.remove("on");
+        i = (i + 1) % imgs.length;
+        var next = imgs[i];
+        if(next.dataset.src && !next.src){ next.src = next.dataset.src; }
+        next.classList.remove("on"); void next.offsetWidth; // restart ken-burns
+        next.classList.add("on");
+      }, 5200);
+    }, card * 1700);
+  });
+  // gentle 3D tilt toward the cursor
+  if(!reduced && window.matchMedia("(hover:hover)").matches){
+    document.querySelectorAll("a.level").forEach(function(card){
+      card.addEventListener("pointermove", function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5;
+        var y = (e.clientY - r.top) / r.height - .5;
+        card.style.transform = "translateY(-8px) rotateY(" + (x*5).toFixed(2) + "deg) rotateX(" + (-y*4).toFixed(2) + "deg)";
+      });
+      card.addEventListener("pointerleave", function(){ card.style.transform = ""; });
+    });
+  }
+})();
+</script>
 </body>
 </html>
