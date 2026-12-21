@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHHS-FRP-PBL · CHHS 特色課程</title>
 <meta name="description" content="CHHS-FRP-PBL 特色課程：G7 漫遊故事林、G8 縱覽人間世、G9 與科學共舞。英文故事 · 中文翻譯 · 英文朗讀。">
+<link rel="icon" type="image/png" href="assets/logo_gold.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -24,6 +25,13 @@ body{margin:0;min-height:100vh;color:var(--ink);
   overflow-x:hidden}
 body::before{content:"";position:fixed;inset:14px;border:1px solid rgba(184,145,63,.45);outline:1px solid rgba(184,145,63,.18);outline-offset:5px;pointer-events:none;z-index:5}
 main{max-width:76rem;margin:0 auto;padding:3.2rem 1.6rem 2.6rem;text-align:center;position:relative}
+.crest{display:flex;justify-content:center;margin-bottom:1.1rem;animation:crestIn 1.2s cubic-bezier(.2,.7,.2,1) both}
+.crest .ring{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(184,145,63,.65);outline:1px solid rgba(184,145,63,.25);outline-offset:5px;
+  background:radial-gradient(circle at 50% 38%,rgba(255,252,242,.95),rgba(246,238,218,.55) 72%,transparent);
+  box-shadow:0 14px 30px -14px rgba(120,92,32,.5),inset 0 0 0 6px rgba(255,255,255,.35)}
+.crest img{width:62px;height:auto;filter:drop-shadow(0 2px 5px rgba(120,92,32,.35))}
+@keyframes crestIn{from{opacity:0;transform:translateY(-14px) scale(.94)}to{opacity:1;transform:none}}
 .eyebrow{letter-spacing:.42em;text-indent:.42em;font-size:.72rem;font-weight:700;color:var(--gold);text-transform:uppercase}
 h1{font-family:"Cormorant Garamond","Noto Serif TC",serif;font-weight:600;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;margin:.35rem 0 .2rem;color:var(--g7)}
 h1 .thin{font-style:italic;font-weight:500;color:var(--gold)}
@@ -107,6 +115,7 @@ footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
 </head>
 <body>
 <main>
+  <div class="crest"><div class="ring"><img src="assets/logo_gold.png" alt="忠信學校校徽" onerror="this.closest('.crest').style.display='none'"></div></div>
   <p class="eyebrow">CHHS · Featured Curriculum · PBL</p>
   <h1>CHHS-FRP<span class="thin">-PBL</span></h1>
   <div class="rule" aria-hidden="true"><span>✦</span></div>
