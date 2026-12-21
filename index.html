@@ -59,13 +59,12 @@ a.level:nth-child(3){animation-delay:.55s;margin-bottom:3.2rem}
 @keyframes rise{to{transform:translateY(0);opacity:1}}
 a.level:hover,a.level:focus-visible{box-shadow:0 38px 64px -20px rgba(30,40,30,.55),0 8px 22px rgba(30,40,30,.22);outline:none}
 a.level:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.slides{position:relative;aspect-ratio:4/4.7;overflow:hidden;background:var(--c)}
-.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;
-  transform:scale(1.12);transition:opacity 1.6s ease}
-.slides img.on{opacity:1;animation:kenburns 7s ease-out forwards}
-@keyframes kenburns{from{transform:scale(1.14) translateY(0)}to{transform:scale(1.03) translateY(-1.5%)}}
+.slides{position:relative;aspect-ratio:1/1;overflow:hidden;background:#f4efe2}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  animation:kenburns 14s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.1) translateY(-2%)}}
 .slides::after{content:"";position:absolute;inset:0;z-index:2;
-  background:linear-gradient(180deg,rgba(10,18,14,.34) 0%,transparent 30%,transparent 42%,rgba(10,18,14,.55) 72%,rgba(8,14,11,.92) 100%)}
+  background:linear-gradient(180deg,rgba(246,241,229,.25) 0%,transparent 32%,transparent 78%,rgba(10,18,14,.18) 100%)}
 .frame{position:absolute;inset:12px;border:1px solid rgba(216,188,122,.75);outline:1px solid rgba(216,188,122,.28);outline-offset:4px;z-index:3;pointer-events:none;
   transition:inset .5s ease}
 a.level:hover .frame{inset:9px}
@@ -75,11 +74,11 @@ a.level:hover .frame{inset:9px}
 a.level:hover .shine{opacity:1;transform:translateX(70%);transition:opacity .3s,transform 1.1s ease}
 .grade{position:absolute;top:1.15rem;left:1.35rem;z-index:5}
 .grade .no{font-family:"Cormorant Garamond",serif;font-size:3.4rem;line-height:.9;font-weight:600;
-  color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  color:var(--c);text-shadow: 0 1px 0 rgba(255,255,255,.7),0 2px 18px rgba(255,252,242,.8)}
 .grade .no small{font-size:1.15rem;letter-spacing:.3em;vertical-align:top}
 .grade .stage{display:inline-block;margin-top:.45rem;padding:.18rem .6rem;border:1px solid rgba(216,188,122,.85);
-  color:#f3e3ba;font-size:.72rem;letter-spacing:.34em;text-indent:.1em;background:rgba(10,18,14,.38);backdrop-filter:blur(3px)}
-.meta{position:absolute;left:0;right:0;bottom:0;z-index:5;padding:1.2rem 1.45rem 1.35rem}
+  color:#f3e3ba;font-size:.72rem;letter-spacing:.34em;text-indent:.1em;background:var(--c);box-shadow:0 6px 16px -8px rgba(30,40,30,.6)}
+.meta{position:relative;z-index:5;padding:1.15rem 1.45rem 1.3rem;background:linear-gradient(160deg,var(--c),#0d1713 130%)}
 .code{font-size:.68rem;letter-spacing:.3em;color:var(--gold-soft);font-weight:700}
 .en{font-family:"Cormorant Garamond","Noto Serif TC",serif;font-style:italic;font-size:1.62rem;line-height:1.15;margin:.28rem 0 .1rem}
 .zh{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.85rem;letter-spacing:.14em;line-height:1.25}
@@ -93,7 +92,6 @@ footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
 @media (max-width:900px){
   .levels{grid-template-columns:1fr;max-width:26rem;margin-inline:auto}
   a.level:nth-child(2),a.level:nth-child(3){margin-bottom:0}
-  .slides{aspect-ratio:4/4.1}
   .journey{display:none}
   body::before{inset:8px}
 }
@@ -133,11 +131,7 @@ footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
 
   <div class="levels">
     <a class="level" href="G7/" style="--c:#123b31;--ca:#718f5f" aria-label="CHHS-FRP-PBL-G7 To Wander in Stories 漫遊故事林">
-      <div class="slides">
-        <img class="on" src="G7/images/story-01/cover.webp" alt="">
-        <img data-src="G7/images/story-25/cover.webp" alt="">
-        <img data-src="G7/images/story-50/cover.webp" alt="">
-      </div>
+      <div class="slides"><img src="assets/cover-g7.jpg" alt="繪本版封面：背著書包的學生沿小徑走向大樹" onerror="this.style.display='none'"></div>
       <div class="frame"></div><div class="shine"></div>
       <div class="grade"><div class="no"><small>G</small>7</div><span class="stage">啟程 · WANDER</span></div>
       <div class="meta">
@@ -151,11 +145,7 @@ footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
     </a>
 
     <a class="level" href="G8/" style="--c:#4d241c;--ca:#b95d43" aria-label="CHHS-FRP-PBL-G8 To Explore the World 縱覽人間世">
-      <div class="slides">
-        <img class="on" src="G8/images/story-30/cover.webp" alt="">
-        <img data-src="G8/images/story-01/cover.webp" alt="">
-        <img data-src="G8/images/story-45/cover.webp" alt="">
-      </div>
+      <div class="slides"><img src="assets/cover-g8.jpg" alt="繪本版封面：學生望向水彩地球" onerror="this.style.display='none'"></div>
       <div class="frame"></div><div class="shine"></div>
       <div class="grade"><div class="no"><small>G</small>8</div><span class="stage">拓展 · EXPLORE</span></div>
       <div class="meta">
@@ -169,11 +159,7 @@ footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
     </a>
 
     <a class="level" href="G9/" style="--c:#173b39;--ca:#4f9994" aria-label="CHHS-FRP-PBL-G9 To Dance with Science 與科學共舞">
-      <div class="slides">
-        <img class="on" src="G9/images/R1/cover.webp" alt="">
-        <img data-src="G9/images/R4/cover.webp" alt="">
-        <img data-src="G9/images/R7/cover.webp" alt="">
-      </div>
+      <div class="slides"><img src="assets/cover-g9.jpg" alt="繪本版封面：學生仰望地球、原子與燒瓶" onerror="this.style.display='none'"></div>
       <div class="frame"></div><div class="shine"></div>
       <div class="grade"><div class="no"><small>G</small>9</div><span class="stage">探究 · DISCOVER</span></div>
       <div class="meta">
@@ -195,23 +181,6 @@ footer .sig{font-family:"Noto Serif TC",serif;font-size:.95rem;color:#4c554d}
 <script>
 (function(){
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  // cover crossfade — each card on its own offset, like turning pages
-  document.querySelectorAll(".slides").forEach(function(box, card){
-    var imgs = box.querySelectorAll("img");
-    imgs.forEach(function(im){ if(im.dataset.src){ var p=new Image(); p.src=im.dataset.src; } });
-    if(reduced || imgs.length < 2) return;
-    var i = 0;
-    setTimeout(function(){
-      setInterval(function(){
-        imgs[i].classList.remove("on");
-        i = (i + 1) % imgs.length;
-        var next = imgs[i];
-        if(next.dataset.src && !next.src){ next.src = next.dataset.src; }
-        next.classList.remove("on"); void next.offsetWidth; // restart ken-burns
-        next.classList.add("on");
-      }, 5200);
-    }, card * 1700);
-  });
   // gentle 3D tilt toward the cursor
   if(!reduced && window.matchMedia("(hover:hover)").matches){
     document.querySelectorAll("a.level").forEach(function(card){
