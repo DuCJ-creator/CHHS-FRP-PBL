@@ -586,7 +586,7 @@
     if (cache[id]) { renderStory(cache[id]); return; }
     document.getElementById("app").innerHTML =
       '<main class="wrap"><p class="loading">載入中…</p></main>';
-    fetch("data/" + id + ".json?v=4")
+    fetch("data/" + id + ".json?v=5")
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.json();
