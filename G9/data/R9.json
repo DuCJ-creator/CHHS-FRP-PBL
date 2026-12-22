@@ -2106,6 +2106,19 @@
    "n": 17
   },
   {
+   "para": 3,
+   "sent": 0,
+   "token_index": 8,
+   "form": "where",
+   "word": "where",
+   "pos": "adv./conj.",
+   "unit_id": "U41",
+   "gloss_zh": "哪裡",
+   "example_en": "Where is the nearest bus stop?",
+   "example_zh": "最近的公車站在哪裡？",
+   "n": 32
+  },
+  {
    "para": 7,
    "sent": 6,
    "token_index": 7,
@@ -2811,11 +2824,11 @@
    "unit_id": "U41",
    "n": 32,
    "word": "where",
-   "pos": "pron.",
+   "pos": "adv./conj.",
    "gloss_zh": "哪裡",
    "example_en": "Where is the nearest bus stop?",
    "example_zh": "最近的公車站在哪裡？",
-   "used": false
+   "used": true
   },
   {
    "unit_id": "U41",

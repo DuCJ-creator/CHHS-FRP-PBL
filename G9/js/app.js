@@ -245,7 +245,7 @@
     if (window.AutoRead) AutoRead.leave();
     stopSpeech();
     current = null;
-    document.title = "CHHS-FRP-PBL-G9 · To Dance with Science 與科學共舞";
+    document.title = "CHHS-FRP-PBL-G9 · To Dance with Science 共舞科學園";
     var progress = loadProgress();
     var doneCount = CATALOG.filter(function (c) {
       var p = progress[c.id];
@@ -254,8 +254,8 @@
     var totalVocab = CATALOG.reduce(function (s, c) { return s + c.vocabCount; }, 0);
     var html =
       '<main class="wrap"><header class="hero">' +
-      '<p class="eyebrow">CHHS-FRP-PBL-G9 · 與科學共舞 · TO DANCE WITH SCIENCE</p>' +
-      "<h1>與科學共舞</h1>" +
+      '<p class="eyebrow">CHHS-FRP-PBL-G9 · 共舞科學園 · TO DANCE WITH SCIENCE</p>' +
+      "<h1>共舞科學園</h1>" +
       '<p class="slogan">提問、觀察、發現。Ask. Observe. Discover.</p>' +
       '<p class="meta">三個 Section · 60 個單元 · 12 篇閱讀 · 英文故事 · 中文翻譯 · 英文朗讀<br>' +
       "粗體單字點按看詞性與中文 · Tr. Shirley Du 杜老師</p>" +
@@ -296,7 +296,7 @@
 
   function renderStory(story, slide) {
     var meta = BY_ID[story.id] || {};
-    document.title = story.title_en + " · CHHS-FRP-PBL-G9 與科學共舞";
+    document.title = story.title_en + " · CHHS-FRP-PBL-G9 共舞科學園";
     var zhOn = showZhDefault();
     var LAST = lastSlide(story);
     slide = Math.max(0, Math.min(LAST, slide || 0));
@@ -586,7 +586,7 @@
     if (cache[id]) { renderStory(cache[id]); return; }
     document.getElementById("app").innerHTML =
       '<main class="wrap"><p class="loading">載入中…</p></main>';
-    fetch("data/" + id + ".json?v=4")
+    fetch("data/" + id + ".json?v=5")
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.json();

@@ -150,7 +150,7 @@ window.JUNIOR2000_CATALOG = [
   "titleZh": "會呼吸的城市",
   "paragraphCount": 10,
   "sentenceCount": 70,
-  "vocabCount": 166
+  "vocabCount": 167
  },
  {
   "id": "R10",
